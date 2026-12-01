@@ -218,6 +218,7 @@ export const iconCategoryDefinitions: IconCategory[] = [
             'referral',
             'reproductive',
             'skin',
+            'stress',
             'skull',
             'surgery',
             'teeth',
@@ -379,6 +380,8 @@ export const iconCategoryDefinitions: IconCategory[] = [
             'crop',
             'eraser',
             'eyedropper',
+            'git-branch',
+            'git-compare',
             'gradient',
             'hammer',
             'hand',
@@ -508,7 +511,7 @@ export const iconCategoryDefinitions: IconCategory[] = [
     {
         id: 'brands',
         label: 'Brands',
-        icons: ['angular', 'github', 'imdb', 'linkedin', 'scss'],
+        icons: ['angular', 'git', 'github', 'imdb', 'linkedin', 'scss'],
     },
     {
         id: 'actions',

@@ -230,6 +230,9 @@ import { gaugeLow } from './icons/gauge-low';
 import { gaugeMedium } from './icons/gauge-medium';
 import { giftBox } from './icons/gift-box';
 import { girl } from './icons/girl';
+import { git } from './icons/git';
+import { gitBranch } from './icons/git-branch';
+import { gitCompare } from './icons/git-compare';
 import { github } from './icons/github';
 import { glass } from './icons/glass';
 import { gloves } from './icons/gloves';
@@ -462,6 +465,7 @@ import { storm } from './icons/storm';
 import { strawberry } from './icons/strawberry';
 import { streaming } from './icons/streaming';
 import { strength } from './icons/strength';
+import { stress } from './icons/stress';
 import { sugar } from './icons/sugar';
 import { sun } from './icons/sun';
 import { surgery } from './icons/surgery';
@@ -603,6 +607,8 @@ export const iconMap: Record<IconName, ReactElement> = {
     'gauge-high': gaugeHigh,
     'gauge-low': gaugeLow,
     'gauge-medium': gaugeMedium,
+    'git-branch': gitBranch,
+    'git-compare': gitCompare,
     'glycemic-index': glycemicIndex,
     'ice-cream': iceCream,
     'invert-selection': invertSelection,
@@ -800,6 +806,7 @@ export const iconMap: Record<IconName, ReactElement> = {
     gateway,
     'gift-box': giftBox,
     girl,
+    git,
     github,
     glass,
     gloves,
@@ -977,6 +984,7 @@ export const iconMap: Record<IconName, ReactElement> = {
     strawberry,
     streaming,
     strength,
+    stress,
     sugar,
     sun,
     surgery,

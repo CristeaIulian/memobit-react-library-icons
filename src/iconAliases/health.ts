@@ -22,6 +22,7 @@ export const aliasesHealth: Record<string, string[]> = {
     referral: ['reference', 'transfer', 'send', 'redirect', 'patient', 'doctor'],
     reproductive: ['fertility', 'obstetric', 'gynecology', 'medical', 'pregnancy'],
     skin: ['dermatology', 'epidermis', 'dermal', 'health', 'medical', 'texture'],
+    stress: ['stressed', 'pressure', 'tension', 'anxiety', 'overwhelmed', 'burnout', 'boiling', 'mental health'],
     skull: ['danger', 'death', 'dead', 'poison', 'skeleton'],
     stethoscope: ['doctor', 'medical', 'health', 'heartbeat', 'diagnosis', 'clinic'],
     surgery: ['medical', 'operation', 'hospital', 'scalpel'],

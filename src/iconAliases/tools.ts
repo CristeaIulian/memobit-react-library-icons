@@ -1,6 +1,8 @@
 export const aliasesTools: Record<string, string[]> = {
     broom: ['clean', 'sweep', 'clear', 'remove'],
     calibrate: ['adjust', 'settings', 'tune', 'configure', 'setup'],
+    'git-branch': ['git', 'branch', 'fork', 'checkout', 'version-control', 'merge'],
+    'git-compare': ['git', 'diff', 'compare', 'changes', 'pull-request', 'merge-request', 'review'],
     hammer: ['tool', 'build', 'fix', 'construction'],
     'ink-cartridge': ['printer', 'toner', 'ink', 'office', 'print', 'refill'],
     magnet: ['force', 'physics', 'attract', 'pull', 'metal'],
