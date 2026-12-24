@@ -19,6 +19,7 @@ export const iconCategoryDefinitions: IconCategory[] = [
             'arrow-bidirectional-vertical',
             'brightness',
             'caret-double-down',
+            'caret-double-up',
             'caret-down',
             'caret-left',
             'caret-right',
