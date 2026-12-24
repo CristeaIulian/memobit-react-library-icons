@@ -81,6 +81,7 @@ import { camera } from './icons/camera';
 import { candy } from './icons/candy';
 import { car } from './icons/car';
 import { carbs } from './icons/carbs';
+import { caretDoubleDown } from './icons/caret-double-down';
 import { caretDown } from './icons/caret-down';
 import { caretLeft } from './icons/caret-left';
 import { caretRight } from './icons/caret-right';
@@ -552,6 +553,7 @@ export const iconMap: Record<IconName, ReactElement> = {
     'calendar-month': calendarMonth,
     'calendar-week': calendarWeek,
     'calendar-year': calendarYear,
+    'caret-double-down': caretDoubleDown,
     'caret-down': caretDown,
     'caret-left': caretLeft,
     'caret-right': caretRight,

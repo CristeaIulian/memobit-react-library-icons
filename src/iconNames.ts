@@ -82,6 +82,7 @@ export type IconName =
     | 'candy'
     | 'car'
     | 'carbs'
+    | 'caret-double-down'
     | 'caret-down'
     | 'caret-left'
     | 'caret-right'

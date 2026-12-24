@@ -88,6 +88,7 @@ export { camera } from './icons/camera';
 export { candy } from './icons/candy';
 export { car } from './icons/car';
 export { carbs } from './icons/carbs';
+export { caretDoubleDown } from './icons/caret-double-down';
 export { caretDown } from './icons/caret-down';
 export { caretLeft } from './icons/caret-left';
 export { caretRight } from './icons/caret-right';

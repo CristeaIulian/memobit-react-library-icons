@@ -85,6 +85,7 @@ export const iconModules: Readonly<Record<string, string>> = {
     'candy': 'candy',
     'car': 'car',
     'carbs': 'carbs',
+    'caret-double-down': 'caretDoubleDown',
     'caret-down': 'caretDown',
     'caret-left': 'caretLeft',
     'caret-right': 'caretRight',

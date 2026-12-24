@@ -6,6 +6,7 @@ export const aliasesNavigation: Record<string, string[]> = {
     'arrow-bidirectional-horizontal': ['resize', 'expand', 'left-right', 'width', 'horizontal', 'stretch'],
     'arrow-bidirectional-vertical': ['resize', 'expand', 'up-down', 'height', 'sort', 'vertical'],
     brightness: ['light', 'display', 'screen', 'intensity', 'dimmer', 'sun'],
+    'caret-double-down': ['chevron', 'double-arrow', 'bottom', 'end', 'last', 'move-to-bottom', 'send-to-bottom'],
     'caret-down': ['arrow', 'below', 'bottom', 'decrease'],
     'caret-left': ['arrow', 'back', 'previous', 'collapse'],
     'caret-right': ['arrow', 'next', 'forward', 'expand'],
